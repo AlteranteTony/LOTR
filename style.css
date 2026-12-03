@@ -1,0 +1,63 @@
+#links-credit{
+    display: flex;
+    flex-direction: row;
+    gap: 39px;
+    padding: 2px;
+    background-color: rgb(247, 77, 77);
+    font-size: 27px;
+    font-weight: bold;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+
+body{
+    background-image:url(middle-earth-map-en-3072px.png);
+    background-size:contain;
+    background-position: center;
+    background-repeat: repeat;
+    color: rgb(0, 0, 0);
+}
+
+.characters{
+    display: flex;
+    align-items: center;
+    gap: 38px;
+    padding: 4px;
+}
+.img{
+    width: 440px;
+    height: 630px;
+}
+
+.img img{
+    width: 440px;
+    height: 630px;
+}
+
+.what-i-think{
+    display: flex;
+    background-color: rgb(189, 124, 197);
+    padding: 10px;
+    border-top: 10px;
+    border-color: black;
+   
+    font-size: 29px;
+    flex-direction: column;
+    
+}
+
+.text{
+    font-size: 29px;
+    font-weight: bold;
+    background-position: center;
+    background-image: url(scroll.png);
+    background-size: 800px 800px;
+}
+
+audio{
+    width: 250px;
+    height: 70px;
+    border-radius: 30px;
+    filter: sepia(90%) saturate(70%);
+
+}
