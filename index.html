@@ -129,12 +129,27 @@
 </div>
 </div>
 
+<h1 id="hhk"> Gollum hid a Secret here can you crack the password</h1>
+
 <div class="chest">
     <input type="text" placeholder="Enter the secret password" >
     <button onclick="unlock()">Unlock</button>
 </div>
 
+<script>
 
+function unlock() {
+let answer = document.querySelector(".chest input").value;
+
+if (answer == "Precious") {
+    alert("gollum's secret fun fact: Gollum was convinced that Bilbo knew the way out all along, and hoped to intercept him near the entrance, lest the goblins apprehend Bilbo and find the Ring. ")
+} else{
+    alert("try again");
+}
+
+
+}
+</script>
 
 
 

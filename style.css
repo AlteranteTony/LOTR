@@ -61,3 +61,34 @@ audio{
     filter: sepia(90%) saturate(70%);
 
 }
+
+.chest{
+    background-color: brown;
+    padding: 20px;
+    width: 250px;
+    border: 5px solid goldenrod;
+
+}
+
+.chest input{
+    padding: 12px;
+    background-color: #3b2110;
+    color: white;
+
+}
+
+#hhk{
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    background-image:url(scroll.png);
+}
+
+a{
+    text-decoration: none;
+
+}
+
+a:hover{
+    text-decoration: dotted;
+    color: rgb(196, 186, 52);
+}
