@@ -13,5 +13,5 @@ now live at:https://middle-earth-six.vercel.app/
   # AI usage
   no i was used
 
-  #Disclaimer
+  # Disclaimer
   this is a fan made project and has nothing to do with original movie/franchise etc.
